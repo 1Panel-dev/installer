@@ -9,7 +9,7 @@ ExecReload=/bin/kill -s HUP $MAINPID
 
 Restart=always
 RestartSec=5
-StartLimitInterval=3600
+StartLimitInterval=60
 StartLimitBurst=5
 StartLimitAction=none
 
